@@ -1,0 +1,4 @@
+{
+  "android": { "min_build": 11 },
+  "ios": { "min_version": "1.1.1" }
+}
