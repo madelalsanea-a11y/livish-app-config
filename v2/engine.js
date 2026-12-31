@@ -8,7 +8,9 @@
   Shopify.locale = LANG; Shopify.routes = { root: ROOT }; Shopify.theme = { role: 'main' };
   function txt(u) { return fetch(u, { credentials: 'same-origin' }).then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.text(); }); }
   function script(u) { return new Promise(function (ok, no) { var s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = function () { no(new Error('script')); }; document.documentElement.appendChild(s); }); }
-  A.ready = txt(ROOT + 'cart').then(function (h) {
+  /* the store answers 429 when busy: wait and ask again, twice */
+  function calm(u, n) { return txt(u).catch(function (e) { if (!n) throw e; return new Promise(function (ok) { setTimeout(ok, n > 1 ? 2500 : 7000); }).then(function () { return calm(u, n - 1); }); }); }
+  A.ready = calm(ROOT + 'cart', 2).then(function (h) {
     var m = h.match(/window\.lvPkCfg\s*=\s*(\{[\s\S]*?\});/), e = h.match(/src="([^"]*livish-pick-rules[^"]*\.js[^"]*)"/);
     if (!m || !e) throw new Error('engine not found');
     window.lvPkCfg = (new Function('return ' + m[1]))();
