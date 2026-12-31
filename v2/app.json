@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 2,
+ "revision": 3,
  "theme": {
   "main": "#770114"
  },
@@ -65,15 +65,15 @@
   },
   "chat": {
    "web": {
-    "ar": "https://www.livish.com/ar/pages/wishlist",
-    "en": "https://www.livish.com/pages/wishlist"
+    "ar": "https://www.livish.com/ar/pages/contact",
+    "en": "https://www.livish.com/pages/contact"
    },
    "js": "(function(){var i=0,t=setInterval(function(){i++;var b=document.getElementById('widget-chat-button');if(b){b.click();clearInterval(t)};if(i>60)clearInterval(t)},300)})()"
   },
   "points": {
    "web": {
-    "ar": "https://www.livish.com/ar/pages/wishlist",
-    "en": "https://www.livish.com/pages/wishlist"
+    "ar": "https://www.livish.com/ar/pages/contact",
+    "en": "https://www.livish.com/pages/contact"
    },
    "js": "(function(){var i=0,t=setInterval(function(){i++;if(window.SmileUI&&SmileUI.openPanel){SmileUI.openPanel();clearInterval(t)};if(i>60)clearInterval(t)},300)})()"
   }
