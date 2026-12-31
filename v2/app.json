@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 6,
+ "revision": 7,
  "theme": {
   "main": "#770114"
  },
@@ -310,6 +310,74 @@
     "Event Ticket",
     "تغليف الهدايا",
     "Gift Packing"
+   ]
+  },
+  "siteHome": {
+   "on": true,
+   "ar": "https://www.livish.com/ar",
+   "en": "https://www.livish.com/",
+   "minutes": 15,
+   "categories": false,
+   "pages": {
+    "care": "659978518601",
+    "perfumes": "659300679753",
+    "makeup": "659977896009",
+    "sunglasses": "673244184649",
+    "men": "665993773129",
+    "collections/livish-mini": "web",
+    "collections/medicube": "medicube-skincare-kuwait"
+   },
+   "sets": [
+    "682753949769"
+   ],
+   "hide": [],
+   "add": [
+    {
+     "after": "tiles",
+     "section": {
+      "id": "points",
+      "type": "points"
+     }
+    },
+    {
+     "after": "banners",
+     "section": {
+      "id": "under",
+      "type": "banners",
+      "width": 172,
+      "ratio": 1,
+      "items": [
+       {
+        "id": "under-667113783369",
+        "title": {
+         "ar": "أقل من 5 د.ك",
+         "en": "Under 5 KD"
+        },
+        "image": {
+         "ar": "https://livish.com/cdn/shop/files/Under_5_AR.jpg",
+         "en": "https://livish.com/cdn/shop/files/Under_5.jpg"
+        },
+        "link": {
+         "collection": "667113783369"
+        }
+       },
+       {
+        "id": "under-667137933385",
+        "title": {
+         "ar": "أقل من 10 د.ك",
+         "en": "Under 10 KD"
+        },
+        "image": {
+         "ar": "https://livish.com/cdn/shop/files/Under_10_AR.jpg",
+         "en": "https://livish.com/cdn/shop/files/Under_10_copy.jpg"
+        },
+        "link": {
+         "collection": "667137933385"
+        }
+       }
+      ]
+     }
+    }
    ]
   }
  },

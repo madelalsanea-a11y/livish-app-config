@@ -30,3 +30,9 @@ Rules
 Links: `{"collection":"659978518601"}`, `{"product":"123"}`, `{"brand":"أنوا"}`, `{"search":"..."}`, `{"screen":"brands|vee|wishlist|<own page>"}`, `{"tab":"cart"}`, `{"web":"https://..."}` (inside the app), `{"url":"https://..."}` (outside the app).
 
 Not for a dashboard: `features`, `links`, `theme`, `tabs`, `engine.js`.
+
+`features.siteHome`: the app's home follows the website's home page (Shopify theme editor). While the site sends nothing, `screens.home.sections` is shown.
+- `on`: true/false. `ar` / `en`: the home page addresses. `minutes`: how often it is read again.
+- `pages`: a website page, or `collections/x`, to a collection; `"web"` opens it as a web page.
+- `sets`: collections drawn as big cards. `hide`: ids of website sections to leave out.
+- `add`: app-only parts, `{"after": "tiles", "section": {...}}`.
