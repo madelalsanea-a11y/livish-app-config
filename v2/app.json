@@ -1,0 +1,794 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "theme": {
+  "main": "#770114"
+ },
+ "tabs": [
+  {
+   "id": "home",
+   "icon": "home",
+   "title": {
+    "ar": "الرئيسية",
+    "en": "Home"
+   }
+  },
+  {
+   "id": "categories",
+   "icon": "grid",
+   "title": {
+    "ar": "الأقسام",
+    "en": "Categories"
+   }
+  },
+  {
+   "id": "vee",
+   "center": true,
+   "title": {
+    "ar": "اسأل ڤي",
+    "en": "Ask Vee"
+   },
+   "link": {
+    "screen": "vee"
+   }
+  },
+  {
+   "id": "cart",
+   "icon": "cart",
+   "title": {
+    "ar": "السلة",
+    "en": "Bag"
+   }
+  },
+  {
+   "id": "account",
+   "icon": "user",
+   "title": {
+    "ar": "حسابي",
+    "en": "Account"
+   }
+  }
+ ],
+ "texts": {
+  "ar": {},
+  "en": {}
+ },
+ "links": {
+  "whatsapp": {
+   "url": "https://wa.me/96522209551"
+  },
+  "skin": {
+   "web": {
+    "ar": "https://www.livish.com/ar/pages/livish-ai-skin-analysis",
+    "en": "https://www.livish.com/pages/livish-ai-skin-analysis"
+   }
+  },
+  "chat": {
+   "web": {
+    "ar": "https://www.livish.com/ar/pages/wishlist",
+    "en": "https://www.livish.com/pages/wishlist"
+   },
+   "js": "(function(){var i=0,t=setInterval(function(){i++;var b=document.getElementById('widget-chat-button');if(b){b.click();clearInterval(t)};if(i>60)clearInterval(t)},300)})()"
+  },
+  "points": {
+   "web": {
+    "ar": "https://www.livish.com/ar/pages/wishlist",
+    "en": "https://www.livish.com/pages/wishlist"
+   },
+   "js": "(function(){var i=0,t=setInterval(function(){i++;if(window.SmileUI&&SmileUI.openPanel){SmileUI.openPanel();clearInterval(t)};if(i>60)clearInterval(t)},300)})()"
+  }
+ },
+ "features": {
+  "api": {
+   "version": "2026-10"
+  },
+  "engine": {
+   "on": true,
+   "timeoutMs": 4500,
+   "page": "https://www.livish.com/robots.txt",
+   "remoteScript": false
+  },
+  "addedPopup": {
+   "on": true,
+   "count": 4
+  },
+  "checkoutPopup": {
+   "on": true,
+   "code": "LVX-CO15R8",
+   "offers": 2,
+   "more": 3
+  },
+  "cartRelated": {
+   "on": true,
+   "count": 8
+  },
+  "cartEmpty": {
+   "collection": "673244938313"
+  },
+  "giftWrap": {
+   "on": false,
+   "variant": null,
+   "price": 3
+  },
+  "freeDelivery": {
+   "on": true,
+   "from": 20
+  },
+  "delivery": {
+   "on": true,
+   "cut": "10:00",
+   "skip": [
+    5
+   ]
+  },
+  "installments": {
+   "on": true,
+   "parts": 4,
+   "min": 0
+  },
+  "points": {
+   "on": true,
+   "perKd": 3
+  },
+  "product": {
+   "lowStock": 5
+  },
+  "brands": {
+   "count": "550+"
+  },
+  "search": {
+   "popular": {
+    "ar": [
+     "واقي شمس",
+     "توم فورد",
+     "ميديكيوب",
+     "عطور نسائية",
+     "أنوا",
+     "ماسك شعر"
+    ],
+    "en": [
+     "Sunscreen",
+     "Tom Ford",
+     "Medicube",
+     "Women perfume",
+     "Anua",
+     "Hair mask"
+    ]
+   }
+  },
+  "vee": {
+   "topics": [
+    {
+     "title": {
+      "ar": "العناية بالبشرة",
+      "en": "Skin care"
+     },
+     "collection": "659978518601"
+    },
+    {
+     "title": {
+      "ar": "عطر هدية",
+      "en": "A perfume gift"
+     },
+     "collection": "673242513481"
+    },
+    {
+     "title": {
+      "ar": "العناية بالشعر",
+      "en": "Hair care"
+     },
+     "collection": "671674368073"
+    },
+    {
+     "title": {
+      "ar": "عطور رجالية",
+      "en": "Men’s perfumes"
+     },
+     "collection": "665993773129"
+    },
+    {
+     "title": {
+      "ar": "مكياج",
+      "en": "Makeup"
+     },
+     "collection": "659977896009"
+    }
+   ]
+  }
+ },
+ "screens": {
+  "home": {
+   "sections": [
+    {
+     "id": "slider",
+     "type": "slider",
+     "seconds": 5,
+     "items": [
+      {
+       "id": "b-682753949769-0",
+       "title": {
+        "ar": "أحلى مع بعض",
+        "en": "Better together"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/banner-mobile-2890x1269_2.jpg",
+        "en": "https://livish.com/cdn/shop/files/4-english-mobile-2890x1269.jpg"
+       },
+       "link": {
+        "collection": "682753949769"
+       }
+      },
+      {
+       "id": "b-673244938313-1",
+       "title": {
+        "ar": "ترند الحين على ليفيش",
+        "en": "Trending on Livish"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Free_Delivery_Banner_Arabic_c0ade851-4648-4161-801a-8f41dd46494f.jpg",
+        "en": "https://livish.com/cdn/shop/files/Free_Delivery_Banner_English_8d30b13f-6b6e-4010-9a2c-b8a99f6d48b0.jpg"
+       },
+       "link": {
+        "collection": "673244938313"
+       }
+      },
+      {
+       "id": "b-659300679753-2",
+       "title": {
+        "ar": "العطور",
+        "en": "Perfumes"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Installment_Banner_Arabic.jpg",
+        "en": "https://livish.com/cdn/shop/files/Installment_Banner_english.jpg"
+       },
+       "link": {
+        "collection": "659300679753"
+       }
+      }
+     ]
+    },
+    {
+     "id": "tiles",
+     "type": "tiles",
+     "items": [
+      {
+       "id": "tile-659978518601",
+       "title": {
+        "ar": "العناية",
+        "en": "Care"
+       },
+       "image": "https://livish.com/cdn/shop/files/1-_Care.jpg",
+       "link": {
+        "collection": "659978518601"
+       }
+      },
+      {
+       "id": "tile-659300679753",
+       "title": {
+        "ar": "العطور",
+        "en": "Perfumes"
+       },
+       "image": "https://livish.com/cdn/shop/files/2-_Perfumes.jpg",
+       "link": {
+        "collection": "659300679753"
+       }
+      },
+      {
+       "id": "tile-659977896009",
+       "title": {
+        "ar": "مكياج",
+        "en": "Makeup"
+       },
+       "image": "https://livish.com/cdn/shop/files/3-_Makeup.jpg",
+       "link": {
+        "collection": "659977896009"
+       }
+      },
+      {
+       "id": "tile-673244184649",
+       "title": {
+        "ar": "النظارات الشمسية",
+        "en": "Sunglasses"
+       },
+       "image": "https://livish.com/cdn/shop/files/4-_Sunglasses.jpg",
+       "link": {
+        "collection": "673244184649"
+       }
+      },
+      {
+       "id": "tile-659167182921",
+       "title": {
+        "ar": "الجمال الكوري",
+        "en": "K-Beauty"
+       },
+       "image": "https://livish.com/cdn/shop/files/5-_K_Beauty.jpg",
+       "link": {
+        "collection": "659167182921"
+       }
+      },
+      {
+       "id": "tile-665993773129",
+       "title": {
+        "ar": "للرجال",
+        "en": "For Men"
+       },
+       "image": "https://livish.com/cdn/shop/files/6-_For_Men.jpg",
+       "link": {
+        "collection": "665993773129"
+       }
+      },
+      {
+       "id": "tile-659978747977",
+       "title": {
+        "ar": "الأظافر",
+        "en": "Nails"
+       },
+       "image": "https://livish.com/cdn/shop/files/7-_Nails.jpg",
+       "link": {
+        "collection": "659978747977"
+       }
+      },
+      {
+       "id": "tile-663702962249",
+       "title": {
+        "ar": "أحدث المنتجات",
+        "en": "New Arrivals"
+       },
+       "image": "https://livish.com/cdn/shop/files/8-_New_Arrivals.jpg",
+       "link": {
+        "collection": "663702962249"
+       }
+      },
+      {
+       "id": "tile-660071448649",
+       "title": {
+        "ar": "العروض",
+        "en": "Deals"
+       },
+       "image": "https://livish.com/cdn/shop/files/9-_Deals_of_the_day.jpg",
+       "link": {
+        "collection": "660071448649"
+       }
+      },
+      {
+       "id": "tile-671489917001",
+       "title": {
+        "ar": "أجهزة الجمال",
+        "en": "Devices"
+       },
+       "image": "https://livish.com/cdn/shop/files/10-_Devices.jpg",
+       "link": {
+        "collection": "671489917001"
+       }
+      }
+     ]
+    },
+    {
+     "id": "points",
+     "type": "points"
+    },
+    {
+     "id": "sets",
+     "type": "sets",
+     "collection": "682753949769",
+     "title": {
+      "ar": "أحلى مع بعض",
+      "en": "Better together"
+     },
+     "sub": {
+      "ar": "مجموعات توفر عليك",
+      "en": "Sets that save you more"
+     },
+     "count": 8
+    },
+    {
+     "id": "row-673244938313",
+     "type": "products",
+     "collection": "673244938313",
+     "title": {
+      "ar": "ترند الحين على ليفيش",
+      "en": "Trending on Livish"
+     },
+     "count": 10
+    },
+    {
+     "id": "banner-659300679753",
+     "title": {
+      "ar": "العطور",
+      "en": "Perfumes"
+     },
+     "image": {
+      "ar": "https://livish.com/cdn/shop/files/Khomrah_banner_arabic.jpg",
+      "en": "https://livish.com/cdn/shop/files/Khomrah_banner_English.jpg"
+     },
+     "link": {
+      "collection": "659300679753"
+     },
+     "type": "banner"
+    },
+    {
+     "id": "row-673242513481",
+     "type": "products",
+     "collection": "673242513481",
+     "title": {
+      "ar": "العطور العصرية",
+      "en": "Modern perfumes"
+     },
+     "count": 10
+    },
+    {
+     "id": "perfume-banners",
+     "type": "banners",
+     "width": 264,
+     "ratio": 2.28,
+     "items": [
+      {
+       "id": "b-661051736137-0",
+       "title": {
+        "ar": "عطور للجنسين",
+        "en": "Unisex perfumes"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Unisex_Banner_Arabic.jpg",
+        "en": "https://livish.com/cdn/shop/files/Unisex_Banner_English.jpg"
+       },
+       "link": {
+        "collection": "661051736137"
+       }
+      },
+      {
+       "id": "b-671636226121-0",
+       "title": {
+        "ar": "عطور نيش",
+        "en": "Niche perfumes"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/niche_Banner_Arabic.jpg",
+        "en": "https://livish.com/cdn/shop/files/niche_Banner_English.jpg"
+       },
+       "link": {
+        "collection": "671636226121"
+       }
+      }
+     ]
+    },
+    {
+     "id": "under",
+     "type": "banners",
+     "width": 172,
+     "ratio": 1,
+     "items": [
+      {
+       "id": "under-667113783369",
+       "title": {
+        "ar": "أقل من 5 د.ك",
+        "en": "Under 5 KD"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Under_5_AR.jpg",
+        "en": "https://livish.com/cdn/shop/files/Under_5.jpg"
+       },
+       "link": {
+        "collection": "667113783369"
+       }
+      },
+      {
+       "id": "under-667137933385",
+       "title": {
+        "ar": "أقل من 10 د.ك",
+        "en": "Under 10 KD"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Under_10_AR.jpg",
+        "en": "https://livish.com/cdn/shop/files/Under_10_copy.jpg"
+       },
+       "link": {
+        "collection": "667137933385"
+       }
+      }
+     ]
+    },
+    {
+     "id": "banner-skin",
+     "title": {
+      "ar": "تحليل البشرة",
+      "en": "Skin analysis"
+     },
+     "image": {
+      "ar": "https://livish.com/cdn/shop/files/AI_Skin_Analysis_arabic_banner.jpg",
+      "en": "https://livish.com/cdn/shop/files/AI_Skin_Analysis_english_banner.jpg"
+     },
+     "link": {
+      "web": {
+       "ar": "https://www.livish.com/ar/pages/livish-ai-skin-analysis",
+       "en": "https://www.livish.com/pages/livish-ai-skin-analysis"
+      }
+     },
+     "type": "banner"
+    },
+    {
+     "id": "banner-659978518601",
+     "title": {
+      "ar": "العناية",
+      "en": "Care"
+     },
+     "image": {
+      "ar": "https://livish.com/cdn/shop/files/skin_products_Arabic_banner.jpg",
+      "en": "https://livish.com/cdn/shop/files/skin_products_English_banner.jpg"
+     },
+     "link": {
+      "collection": "659978518601"
+     },
+     "type": "banner"
+    },
+    {
+     "id": "row-673242218569",
+     "type": "products",
+     "collection": "673242218569",
+     "title": {
+      "ar": "ترندات العناية",
+      "en": "Care trends"
+     },
+     "count": 10
+    },
+    {
+     "id": "banner-671674368073",
+     "title": {
+      "ar": "العناية بالشعر",
+      "en": "Hair care"
+     },
+     "image": {
+      "ar": "https://livish.com/cdn/shop/files/Hair_Routine_arabic_banner.jpg",
+      "en": "https://livish.com/cdn/shop/files/Hair_Routine_English_banner.jpg"
+     },
+     "link": {
+      "collection": "671674368073"
+     },
+     "type": "banner"
+    },
+    {
+     "id": "row-671674368073",
+     "type": "products",
+     "collection": "671674368073",
+     "title": {
+      "ar": "العناية بالشعر",
+      "en": "Hair care"
+     },
+     "count": 10
+    },
+    {
+     "id": "row-659302252617",
+     "type": "products",
+     "collection": "659302252617",
+     "title": {
+      "ar": "العناية بالجسم",
+      "en": "Body care"
+     },
+     "count": 10
+    },
+    {
+     "id": "banner-659977896009",
+     "title": {
+      "ar": "مكياج",
+      "en": "Makeup"
+     },
+     "image": {
+      "ar": "https://livish.com/cdn/shop/files/Makeup_main_banner_arabic.jpg",
+      "en": "https://livish.com/cdn/shop/files/Makeup_main_banner_English.jpg"
+     },
+     "link": {
+      "collection": "659977896009"
+     },
+     "type": "banner"
+    },
+    {
+     "id": "makeup-banners",
+     "type": "banners",
+     "width": 264,
+     "ratio": 2.28,
+     "items": [
+      {
+       "id": "b-671663194185-0",
+       "title": {
+        "ar": "مكياج الشفايف",
+        "en": "Lip makeup"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Lipstick_banner_arabic.jpg",
+        "en": "https://livish.com/cdn/shop/files/Lipstick_banner_English.jpg"
+       },
+       "link": {
+        "collection": "671663194185"
+       }
+      },
+      {
+       "id": "b-671664570441-0",
+       "title": {
+        "ar": "أدوات المكياج",
+        "en": "Makeup tools"
+       },
+       "image": {
+        "ar": "https://livish.com/cdn/shop/files/Makeup_tools_banner_Arabic.jpg",
+        "en": "https://livish.com/cdn/shop/files/Makeup_tools_banner_english.jpg"
+       },
+       "link": {
+        "collection": "671664570441"
+       }
+      }
+     ]
+    },
+    {
+     "id": "banner-673244184649",
+     "title": {
+      "ar": "النظارات الشمسية",
+      "en": "Sunglasses"
+     },
+     "image": {
+      "ar": "https://livish.com/cdn/shop/files/sunglasses_main_arabic_banner.jpg",
+      "en": "https://livish.com/cdn/shop/files/sunglasses_main_English_banner.jpg"
+     },
+     "link": {
+      "collection": "673244184649"
+     },
+     "type": "banner"
+    },
+    {
+     "id": "row-665993773129",
+     "type": "products",
+     "collection": "665993773129",
+     "title": {
+      "ar": "للرجال",
+      "en": "For men"
+     },
+     "count": 10
+    },
+    {
+     "id": "row-668793274441",
+     "type": "products",
+     "collection": "668793274441",
+     "title": {
+      "ar": "ميديكيوب",
+      "en": "Medicube"
+     },
+     "count": 10
+    },
+    {
+     "id": "row-661051736137",
+     "type": "products",
+     "collection": "661051736137",
+     "title": {
+      "ar": "عطور للجنسين",
+      "en": "Unisex perfumes"
+     },
+     "count": 10
+    }
+   ]
+  },
+  "categories": {
+   "sections": [
+    {
+     "id": "grid",
+     "type": "tiles",
+     "grid": true,
+     "columns": 3,
+     "items": [
+      {
+       "id": "tile-659978518601",
+       "title": {
+        "ar": "العناية",
+        "en": "Care"
+       },
+       "image": "https://livish.com/cdn/shop/files/1-_Care.jpg",
+       "link": {
+        "collection": "659978518601"
+       }
+      },
+      {
+       "id": "tile-659300679753",
+       "title": {
+        "ar": "العطور",
+        "en": "Perfumes"
+       },
+       "image": "https://livish.com/cdn/shop/files/2-_Perfumes.jpg",
+       "link": {
+        "collection": "659300679753"
+       }
+      },
+      {
+       "id": "tile-659977896009",
+       "title": {
+        "ar": "مكياج",
+        "en": "Makeup"
+       },
+       "image": "https://livish.com/cdn/shop/files/3-_Makeup.jpg",
+       "link": {
+        "collection": "659977896009"
+       }
+      },
+      {
+       "id": "tile-673244184649",
+       "title": {
+        "ar": "النظارات الشمسية",
+        "en": "Sunglasses"
+       },
+       "image": "https://livish.com/cdn/shop/files/4-_Sunglasses.jpg",
+       "link": {
+        "collection": "673244184649"
+       }
+      },
+      {
+       "id": "tile-659167182921",
+       "title": {
+        "ar": "الجمال الكوري",
+        "en": "K-Beauty"
+       },
+       "image": "https://livish.com/cdn/shop/files/5-_K_Beauty.jpg",
+       "link": {
+        "collection": "659167182921"
+       }
+      },
+      {
+       "id": "tile-665993773129",
+       "title": {
+        "ar": "للرجال",
+        "en": "For Men"
+       },
+       "image": "https://livish.com/cdn/shop/files/6-_For_Men.jpg",
+       "link": {
+        "collection": "665993773129"
+       }
+      },
+      {
+       "id": "tile-659978747977",
+       "title": {
+        "ar": "الأظافر",
+        "en": "Nails"
+       },
+       "image": "https://livish.com/cdn/shop/files/7-_Nails.jpg",
+       "link": {
+        "collection": "659978747977"
+       }
+      },
+      {
+       "id": "tile-663702962249",
+       "title": {
+        "ar": "أحدث المنتجات",
+        "en": "New Arrivals"
+       },
+       "image": "https://livish.com/cdn/shop/files/8-_New_Arrivals.jpg",
+       "link": {
+        "collection": "663702962249"
+       }
+      },
+      {
+       "id": "tile-660071448649",
+       "title": {
+        "ar": "العروض",
+        "en": "Deals"
+       },
+       "image": "https://livish.com/cdn/shop/files/9-_Deals_of_the_day.jpg",
+       "link": {
+        "collection": "660071448649"
+       }
+      },
+      {
+       "id": "tile-671489917001",
+       "title": {
+        "ar": "أجهزة الجمال",
+        "en": "Devices"
+       },
+       "image": "https://livish.com/cdn/shop/files/10-_Devices.jpg",
+       "link": {
+        "collection": "671489917001"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "account": {
+   "items": []
+  }
+ }
+}
