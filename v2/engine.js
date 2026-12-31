@@ -32,7 +32,7 @@
     var lines = cart.map(function (l) { return { id: num(l.product), type: l.typeEn || l.type, title: l.titleEn || l.title, price: Math.round(l.price * 100), qty: l.qty }; });
     var ex = {}; cart.forEach(function (l) { ex[num(l.product)] = 1; }); ex[pid] = 1;
     function ask(x, dry) { return lvPk.atc({ mode: 'popup', n: 4, anchor: an, lines: lines, exclude: x, dry: dry }); }
-    return A.ready.then(function () { return Promise.all([ask(ex), A.swap(cart, pid, 1500)]); }).then(function (r) {
+    return A.ready.then(function () { return Promise.all([ask(ex), A.swap(cart, pid, 2200)]); }).then(function (r) {
       var O = r[0] || [], w = r[1], no = Object.assign({}, ex), out = [];
       if (w) w.cs.concat(w.sets).forEach(function (i) { no[i] = 1; });
       function take(c) { if (!c || !c.v || no[c.id] || (w && c.bun) || out.length > 3) return; no[c.id] = 1; out.push(c); }
@@ -44,6 +44,8 @@
       });
     });
   };
+  /* read ahead, so the first pop-up can already have the swap card */
+  A.ready.then(function () { swap().then(function () { lvPk.bundles && lvPk.bundles().catch(function () {}); }, function () {}); }, function () {});
   /* "Swap for the bundle and save": the site's own finder and words (window.lvSwap in livish-popup-checkout.js) */
   var SW;
   function swap() {
