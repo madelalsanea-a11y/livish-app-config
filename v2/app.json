@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 7,
+ "revision": 8,
  "theme": {
   "main": "#770114"
  },
@@ -96,12 +96,13 @@
   "checkoutPopup": {
    "on": true,
    "code": "LVX-CO15R8",
-   "offers": 2,
-   "more": 3
+   "offers": 3,
+   "more": 7,
+   "onBag": true
   },
   "cartRelated": {
    "on": true,
-   "count": 8
+   "count": 4
   },
   "cartEmpty": {
    "collection": "673244938313"

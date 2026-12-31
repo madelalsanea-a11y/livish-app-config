@@ -36,3 +36,9 @@ Not for a dashboard: `features`, `links`, `theme`, `tabs`, `engine.js`.
 - `pages`: a website page, or `collections/x`, to a collection; `"web"` opens it as a web page.
 - `sets`: collections drawn as big cards. `hide`: ids of website sections to leave out.
 - `add`: app-only parts, `{"after": "tiles", "section": {...}}`.
+
+## Pop-up counts (same as the website)
+- `addedPopup.count` 4: cards after the first add of a visit, always an even number.
+- `checkoutPopup.offers` 3 (15% offers in one row) and `more` 7 ("often bought").
+  `onBag` true: a tap on the bag opens it once per visit; false: only the payment button does.
+- `cartRelated.count` 4: the row inside the bag.
