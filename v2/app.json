@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 8,
+ "revision": 9,
  "theme": {
   "main": "#770114"
  },
@@ -71,11 +71,15 @@
    "js": "(function(){var ar=document.documentElement.lang.indexOf('ar')===0||location.pathname.indexOf('/ar')===0,m=document.getElementById('MainContent');if(m)m.style.display='none';var b=document.createElement('div');b.style.cssText='padding:38vh 24px 0;text-align:center;font-size:16px;line-height:1.7;color:#4a3a3d';b.textContent=ar?'جارٍ فتح الدردشة…':'Opening the chat…';document.body.appendChild(b);var i=0,t=setInterval(function(){i++;var o=document.getElementById('widget-chat-button');if(o){clearInterval(t);o.click()}else if(i===40){b.textContent='';var a=document.createElement('a');a.href='https://wa.me/96522209551';a.textContent=ar?'الدردشة تأخرت، كلمنا واتساب':'The chat is slow, WhatsApp us';a.style.cssText='display:inline-block;padding:14px 26px;border-radius:30px;background:#770114;color:#fff;text-decoration:none';b.appendChild(a)}else if(i>300)clearInterval(t)},300)})()"
   },
   "points": {
-   "web": {
-    "ar": "https://www.livish.com/ar/pages/contact",
-    "en": "https://www.livish.com/pages/contact"
+   "title": {
+    "ar": "نقاط ڤي",
+    "en": "Vee points"
    },
-   "js": "(function(){var ar=document.documentElement.lang.indexOf('ar')===0||location.pathname.indexOf('/ar')===0,m=document.getElementById('MainContent');if(m)m.style.display='none';var b=document.createElement('div');b.style.cssText='padding:38vh 24px 0;text-align:center;font-size:16px;line-height:1.7;color:#4a3a3d';b.textContent=ar?'جارٍ فتح نقاطك…':'Opening your points…';document.body.appendChild(b);var i=0,t=setInterval(function(){i++;var o=window.SmileUI&&SmileUI.openPanel;if(o){clearInterval(t);SmileUI.openPanel()}else if(i===40){b.textContent='';var a=document.createElement('a');a.href='https://wa.me/96522209551';a.textContent=ar?'تأخرت الصفحة، كلمنا واتساب':'This is slow, WhatsApp us';a.style.cssText='display:inline-block;padding:14px 26px;border-radius:30px;background:#770114;color:#fff;text-decoration:none';b.appendChild(a)}else if(i>300)clearInterval(t)},300)})()"
+   "web": {
+    "ar": "https://www.livish.com/ar/search?view=account-points",
+    "en": "https://www.livish.com/search?view=account-points"
+   },
+   "js": "(function(){var s=document.createElement('style');s.textContent='.lva .top,.lva .sd{display:none!important}.lva{padding-top:12px!important}';document.head.appendChild(s)})()"
   }
  },
  "features": {
