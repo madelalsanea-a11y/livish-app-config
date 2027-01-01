@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 13,
+ "revision": 14,
  "theme": {
   "main": "#770114"
  },
@@ -83,6 +83,10 @@
   }
  },
  "features": {
+  "apple": {
+   "on": true,
+   "url": "https://livish-login.onrender.com"
+  },
   "api": {
    "version": "2026-10"
   },
