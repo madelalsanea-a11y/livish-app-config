@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 9,
+ "revision": 10,
  "theme": {
   "main": "#770114"
  },
@@ -322,7 +322,7 @@
    "ar": "https://www.livish.com/ar",
    "en": "https://www.livish.com/",
    "minutes": 15,
-   "categories": false,
+   "categories": true,
    "pages": {
     "care": "659978518601",
     "perfumes": "659300679753",
