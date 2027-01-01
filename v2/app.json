@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 12,
+ "revision": 13,
  "theme": {
   "main": "#770114"
  },
@@ -330,11 +330,16 @@
     "sunglasses": "673244184649",
     "men": "665993773129",
     "collections/livish-mini": "web",
-    "collections/medicube": "medicube-skincare-kuwait"
+    "collections/medicube": "medicube-skincare-kuwait",
+    "العطور": "659300679753",
+    "منتجات-العناية-الكويت-العناية-بالبشرة-والشعر-والجسم-حية": "659978518601",
+    "مكياج-في-الكويت": "659977896009",
+    "النظارات-الشمسية": "673244184649",
+    "منتجات-رجالية-في-الكويت": "665993773129",
+    "brands": "screen:brands",
+    "العلامات-التجارية": "screen:brands"
    },
-   "sets": [
-    "682753949769"
-   ],
+   "sets": [],
    "hide": [],
    "add": [
     {
@@ -345,6 +350,17 @@
      }
     }
    ]
+  },
+  "siteMenu": {
+   "on": true,
+   "ar": "https://www.livish.com/ar?section_id=mobile-categories-grid",
+   "en": "https://www.livish.com/?section_id=mobile-categories-grid",
+   "minutes": 60,
+   "pills": true
+  },
+  "productRelated": {
+   "on": true,
+   "count": 6
   }
  },
  "screens": {

@@ -138,5 +138,16 @@
       return (window.lvNear ? lvNear.find(q, LANG) : []).concat(LivishSearchCore.corrections(q, window.lvSearchData, types(), []));
     });
   };
+  /* results in the order of the website's search page: exact names first, then best selling (livish-search-merch.json) */
+  var M;
+  A.order = function (q, items, sort) {
+    return A.words().then(function () {
+      return M = M || fetch(A.searchCfg.merchUrl).then(function (r) { if (!r.ok) throw new Error('merch'); return r.json(); }).then(function (r) { var o = {}; r.items.forEach(function (x, i) { o[x[0]] = i; }); return o; }).catch(function (e) { M = null; throw e; });
+    }).then(function (rank) {
+      var C = LivishSearchCore, p = C.parse(q, window.lvSearchData), by = sort || (p.sort === 'relevance' ? 'best-selling' : p.sort);
+      return items.map(function (x, i) { x.vendor = x.vendor || ''; x.variants = []; x.tags = x.tags || []; x.sourceOrder = i; x.score = 0; x.bestRank = rank[x.id]; return x; })
+        .sort(function (a, b) { return C.compareMatches(a, b, p, by); }).map(function (x) { return x.id; });
+    });
+  };
   A.call = function (name, args) { return A[name].apply(null, args).then(function (r) { return JSON.stringify({ ok: r }); }, function (e) { return JSON.stringify({ error: String(e && e.message || e) }); }); };
 })();
