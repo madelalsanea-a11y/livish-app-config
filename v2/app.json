@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 17,
+ "revision": 18,
  "theme": {
   "main": "#770114"
  },
@@ -332,7 +332,9 @@
     "Gift Packing"
    ]
   },
-  "sectionWords": {"on": true},
+  "sectionWords": {
+   "on": true
+  },
   "siteHome": {
    "on": true,
    "ar": "https://www.livish.com/ar",
@@ -377,6 +379,195 @@
   "productRelated": {
    "on": true,
    "count": 6
+  },
+  "categoryCards": {
+   "on": true,
+   "cards": [
+    {
+     "title": {
+      "ar": "العطور",
+      "en": "Perfumes"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/perfumes.jpg",
+     "menu": [
+      "659300679753"
+     ],
+     "link": {
+      "collection": "659300679753"
+     }
+    },
+    {
+     "title": {
+      "ar": "منتجات العناية",
+      "en": "Care"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/care.jpg",
+     "menu": [
+      "659978518601"
+     ],
+     "link": {
+      "collection": "659978518601"
+     }
+    },
+    {
+     "title": {
+      "ar": "مكياج",
+      "en": "Makeup"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/makeup.jpg",
+     "menu": [
+      "659977896009"
+     ],
+     "link": {
+      "collection": "659977896009"
+     }
+    },
+    {
+     "title": {
+      "ar": "للرجال",
+      "en": "For Men"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/men.jpg",
+     "menu": [
+      "665993773129"
+     ],
+     "link": {
+      "collection": "665993773129"
+     }
+    },
+    {
+     "title": {
+      "ar": "العناية بالشعر",
+      "en": "Hair Care"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/hair.jpg",
+     "link": {
+      "collection": "العناية-بالشعر-1"
+     }
+    },
+    {
+     "title": {
+      "ar": "الأظافر",
+      "en": "Nails"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/nails.jpg",
+     "menu": [
+      "659978747977",
+      "الأظافر",
+      "nails"
+     ],
+     "link": {
+      "collection": "659978747977"
+     }
+    },
+    {
+     "title": {
+      "ar": "الجمال الكوري",
+      "en": "K-Beauty"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/korean.jpg",
+     "link": {
+      "collection": "659167182921"
+     }
+    },
+    {
+     "title": {
+      "ar": "النظارات الشمسية",
+      "en": "Sunglasses"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/sunglasses.jpg",
+     "menu": [
+      "673244184649"
+     ],
+     "link": {
+      "collection": "673244184649"
+     }
+    },
+    {
+     "title": {
+      "ar": "أجهزة الجمال",
+      "en": "Devices"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/devices.jpg",
+     "link": {
+      "collection": "671489917001"
+     }
+    },
+    {
+     "title": {
+      "ar": "ليتل ليفيش",
+      "en": "Little Livish"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/mini.jpg",
+     "menu": [
+      "livish-mini"
+     ],
+     "link": {
+      "web": "https://www.livish.com/ar/collections/livish-mini"
+     }
+    },
+    {
+     "title": {
+      "ar": "الهدايا",
+      "en": "Gifts"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/gifts.jpg",
+     "menu": [
+      "الهدايا",
+      "gift"
+     ],
+     "link": {
+      "web": "https://www.livish.com/ar/pages/مجموعات-الهدايا-للنساء-والرجال"
+     }
+    },
+    {
+     "title": {
+      "ar": "صالونات وسبا",
+      "en": "Salons & Spa"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/salons.jpg",
+     "menu": [
+      "salon-booking"
+     ],
+     "link": {
+      "web": "https://www.livish.com/ar/pages/salon-booking-kuwait"
+     }
+    },
+    {
+     "title": {
+      "ar": "أحدث المنتجات",
+      "en": "New Arrivals"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/new.jpg",
+     "link": {
+      "collection": "663702962249"
+     }
+    },
+    {
+     "title": {
+      "ar": "العروض",
+      "en": "Deals"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/deals.jpg",
+     "link": {
+      "collection": "660071448649"
+     }
+    },
+    {
+     "title": {
+      "ar": "الماركات",
+      "en": "Brands"
+     },
+     "image": "https://raw.githubusercontent.com/madelalsanea-a11y/livish-app-config/v2/v2/cats/brands.jpg",
+     "menu": [
+      "screen:brands",
+      "العلامات-التجارية"
+     ],
+     "link": {
+      "screen": "brands"
+     }
+    }
+   ]
   }
  },
  "screens": {
