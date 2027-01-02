@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 14,
+ "revision": 15,
  "theme": {
   "main": "#770114"
  },
@@ -50,8 +50,15 @@
   }
  ],
  "texts": {
-  "ar": {},
-  "en": {}
+  "ar": {
+   "login": "دخول أو حساب جديد",
+   "loginSub": "ما عندك حساب؟ ينفتح لك واحد على طول",
+   "withEmail": "المتابعة بالإيميل"
+  },
+  "en": {
+   "login": "Log in or sign up",
+   "loginSub": "No account yet? We open one for you right away"
+  }
  },
  "links": {
   "whatsapp": {
