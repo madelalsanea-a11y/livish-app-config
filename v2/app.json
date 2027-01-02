@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 15,
+ "revision": 16,
  "theme": {
   "main": "#770114"
  },
@@ -149,6 +149,10 @@
   },
   "product": {
    "lowStock": 5
+  },
+  "recentlyViewed": {
+   "on": true,
+   "count": 14
   },
   "brands": {
    "count": "550+"
