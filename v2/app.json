@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "revision": 16,
+ "revision": 17,
  "theme": {
   "main": "#770114"
  },
@@ -332,6 +332,7 @@
     "Gift Packing"
    ]
   },
+  "sectionWords": {"on": true},
   "siteHome": {
    "on": true,
    "ar": "https://www.livish.com/ar",
